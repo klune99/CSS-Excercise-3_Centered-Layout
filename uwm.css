@@ -1,0 +1,104 @@
+/* Base styles */
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.5;
+    color: #000;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+/* Header styles */
+header {
+    background-color: #f49446;
+    padding: 20px 30px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0 0 10px 0;
+    color: #000;
+}
+
+header > p {
+    margin: 0 0 15px 0;
+}
+
+header ul {
+    margin: 0;
+    padding-left: 40px;
+}
+
+header ul li {
+    margin-bottom: 3px;
+}
+
+header ul li a {
+    color: #00008b;
+}
+
+/* Main content styles */
+main {
+    background-color: #e8a87c;
+    padding: 20px 30px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+main section {
+    margin-bottom: 20px;
+}
+
+main h2 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0 0 12px 0;
+    color: #000;
+}
+
+main h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 15px 0 8px 0;
+    color: #000;
+}
+
+main p {
+    margin: 0 0 12px 0;
+}
+
+/* Abbreviation styles */
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+/* Footer styles */
+footer {
+    background-color: #d9a9ce;
+    padding: 20px 30px;
+}
+
+footer h2 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+footer > p {
+    margin: 15px 0 10px 0;
+    font-weight: bold;
+}
+
+footer ul {
+    margin: 0 0 10px 0;
+    padding-left: 40px;
+}
+
+footer ul li {
+    margin-bottom: 3px;
+}
+
+footer ul li a {
+    color: #4b0082;
+}

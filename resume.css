@@ -1,0 +1,57 @@
+/* Base styles */
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.5;
+    color: #000;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+/* Header styles */
+header {
+    background-color: #46bcee;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 40px 20px 40px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0 0 15px 0;
+    color: #000;
+}
+
+header address {
+    font-style: italic;
+    line-height: 1.4;
+}
+
+/* Main content styles */
+main {
+    background-color: #46bcee;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 40px 40px 40px;
+}
+
+section {
+    margin-bottom: 5px;
+}
+
+section h2 {
+    font-size: 1.5rem;
+    margin: 15px 0 10px 0;
+    color: #000;
+}
+
+section h3 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 12px 0 5px 0;
+    color: #000;
+}
+
+section p {
+    margin: 0 0 8px 0;
+}
